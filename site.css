@@ -352,3 +352,18 @@ table.bands-t{width:100%;border-collapse:collapse;font-family:var(--mono);font-s
 .wcard .wtag{font:700 9px var(--mono);letter-spacing:.1em}
 .wcard em{font-style:normal;font-size:10.5px;color:var(--green-lt);font-weight:600;margin-top:2px}
 .wgo{margin-top:10px;background:var(--green);color:#fff;border-radius:10px;text-align:center;padding:10px;font-weight:700;font-size:12px;letter-spacing:.08em}
+
+/* legal pages */
+.legal{max-width:780px}
+.legal p,.legal li{color:var(--cream);line-height:1.65;margin:0 0 14px}
+.legal h2{font-family:var(--display);font-size:30px;letter-spacing:.02em;margin:32px 0 12px;font-weight:400}
+.legal ul{padding-left:22px;margin:0 0 14px}
+.legal a{color:var(--green-lt)}
+.legal .tbl{overflow-x:auto;margin:6px 0 20px;border:1px solid var(--line);border-radius:12px}
+.legal table{border-collapse:collapse;width:100%;font-size:15px}
+.legal th,.legal td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.legal th{background:var(--surface);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.legal tr:last-child td{border-bottom:0}
+footer .legal-links a,footer .copy{font-size:13px;color:var(--dim)}
+footer .legal-links{flex-basis:100%}
+footer .copy{flex-basis:100%}
