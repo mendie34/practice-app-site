@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="Make every session count, wherever you are. The Practice App scores your golf practice like a round, shows where you lose shots with Strokes Gained, and lets you compare with friends.">
 <meta name="twitter:image" content="https://thepracticeapp.co.uk/images/photo-range-distance-control.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"The Practice App","applicationCategory":"SportsApplication","operatingSystem":"iOS, Web","url":"https://thepracticeapp.co.uk/","description":"Golf practice app that scores every range, short game and putting session like a round, with Strokes Gained analysis, yardage gapping, a wedge matrix, head-to-head games and friend comparisons.","offers":[{"@type":"Offer","price":"4.99","priceCurrency":"GBP","name":"Monthly"},{"@type":"Offer","price":"39","priceCurrency":"GBP","name":"Annual"}]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"The Practice App","applicationCategory":"SportsApplication","operatingSystem":"iOS, Web","url":"https://thepracticeapp.co.uk/","description":"Golf practice app that scores every range, short game and putting session like a round, with Strokes Gained analysis, yardage gapping, a wedge matrix, head-to-head games and friend comparisons.","offers":[{"@type":"Offer","price":"3.99","priceCurrency":"GBP","name":"Monthly"},{"@type":"Offer","price":"39.99","priceCurrency":"GBP","name":"Annual"}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@500;700&display=swap">
@@ -37,6 +37,9 @@
     <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20 a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2 a5 5 0 0 1 5.5 5.8"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5 H20 V16 H9 L5 20 V16 H4 Z"/></symbol>
     <symbol id="i-shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7 H7 L15 17 H21"/><path d="M3 17 H7 L9.5 14"/><path d="M13 10 L15 7 H21"/><path d="M18 4 L21 7 L18 10"/><path d="M18 14 L21 17 L18 20"/></symbol>
+    <symbol id="i-nine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L13.8 9.2 L20 11 L13.8 12.8 L12 19 L10.2 12.8 L4 11 L10.2 9.2 Z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15 V3"/><path d="M7 8 L12 3 L17 8"/><path d="M5 13 V20 H19 V13"/></symbol>
   </defs>
 </svg>
 
@@ -117,12 +120,12 @@
         <div class="chip"><svg><use href="#i-range"/></svg></div>
         <h3>Practice that feels like a round</h3>
         <p>Random targets, a score to par, and pressure on every swing. The habits carry to the course.</p>
-        <span class="tag">DISTANCE CONTROL · TEE ACCURACY</span>
+        <span class="tag">DISTANCE CONTROL · TEE ACCURACY · 9-BALL</span>
       </article>
       <article class="benefit">
         <div class="chip"><svg><use href="#i-analysis"/></svg></div>
         <h3>Know what to practise next</h3>
-        <p>Strokes Gained shows where you lose shots, so you stop grinding what's already good.</p>
+        <p>Strokes Gained and your shot pattern show where you lose shots, so you stop grinding what's already good.</p>
         <span class="tag">ANALYSIS · COACH SUMMARY</span>
       </article>
       <article class="benefit">
@@ -140,7 +143,7 @@
       <article class="benefit">
         <div class="chip"><svg><use href="#i-compete"/></svg></div>
         <h3>Beat your mates, not the bucket</h3>
-        <p>Head-to-head games for 2 to 4 players, and friends to compare stats with.</p>
+        <p>Head-to-head games for 2 to 4 players. Play together and the result lands in everyone's app.</p>
         <span class="tag">COMPETE · FRIENDS</span>
       </article>
     </div>
@@ -153,9 +156,10 @@
       <span class="eyebrow">Try it</span>
       <h2>Your practice, scored to par.</h2>
       <p class="lead">Treat your practice like a round. Hit it close and you make birdie. Too far away and you'll be making bogey.</p>
+      <p class="small">Your miss counts carry <em>and</em> line, so a pushed shot costs you just like a short one.</p>
       <p class="small">Every ability level has its own thresholds, from PGA Tour to 30 handicap. Here's the Tour standard. <a href="scoring.html" style="color:var(--green-lt)">See every level</a></p>
       <div class="bands" aria-label="PGA Tour scoring bands">
-        <div class="bh"><span>PGA TOUR</span><span>MISS, % OF TARGET</span></div>
+        <div class="bh"><span>PGA TOUR</span><span>DISTANCE FROM PIN, % OF TARGET</span></div>
         <div><span class="g">EAGLE</span><span>within 1%</span></div>
         <div><span class="g">BIRDIE</span><span>within 3%</span></div>
         <div><span>PAR</span><span>within 5%</span></div>
@@ -172,30 +176,131 @@
         </div>
         <div class="chip"><svg><use href="#i-range"/></svg></div>
       </div>
-      <div class="stats">
-        <div class="stat"><span class="eyebrow">Previous shot</span><div class="v" id="prev">—</div></div>
-        <div class="stat"><span class="eyebrow">Round to par</span><div class="v" id="total">E</div></div>
+      <div class="sim-mid">
+        <svg class="pattern pattern-sm" id="simPat" viewBox="0 0 160 160" role="img" aria-label="Your shots plotted around the pin"></svg>
+        <div class="stats stats-col">
+          <div class="stat"><span class="eyebrow">Previous shot</span><div class="v" id="prev">—</div></div>
+          <div class="stat"><span class="eyebrow">Round to par</span><div class="v" id="total">E</div></div>
+        </div>
       </div>
-      <div class="range-row">
-        <label for="carry">Your carry <output id="carryOut">140 yds</output></label>
-        <input type="range" id="carry" min="100" max="190" value="140">
+      <div class="entry">
+        <label class="fld" for="carry"><span>Carry (yds)</span><input id="carry" type="number" inputmode="numeric" min="1" max="400" placeholder="e.g. 138" autocomplete="off"></label>
+        <label class="fld" for="offline"><span>Offline (yds)</span><input id="offline" type="number" inputmode="numeric" min="0" max="100" placeholder="0" autocomplete="off"></label>
       </div>
+      <div class="seg seg-sm" role="radiogroup" aria-label="Miss side">
+        <button type="button" role="radio" id="sideL" data-side="-1" aria-checked="false">&#9664; Left</button>
+        <button type="button" role="radio" id="sideR" data-side="1" aria-checked="false">Right &#9654;</button>
+      </div>
+      <p class="entry-note" id="entryNote">Enter your carry. Add how far offline it finished and pick a side, or leave it at 0.</p>
       <button class="btn btn-primary" id="hit" type="button" style="justify-content:center">Log shot</button>
       <div class="log" id="log" aria-label="Shots this round"></div>
     </div>
   </div>
 </section>
 
-<section class="divider">
+<section class="disp divider" id="dispersion">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">How it works</span>
-      <h2>Thirty seconds to set up. One tap per shot.</h2>
+    <div class="try-copy">
+      <span class="eyebrow">Dispersion</span>
+      <h2>Find your real miss.</h2>
+      <p class="lead">Every shot plotted around the pin. See if you miss left, right, short or long, and what it costs you.</p>
+      <ul class="feat">
+        <li><span class="chip"><svg><use href="#i-range"/></svg></span>Your true pattern, not one average</li>
+        <li><span class="chip"><svg><use href="#i-analysis"/></svg></span>Shots lost to line, in black and white</li>
+        <li><span class="chip"><svg><use href="#i-yard"/></svg></span>Off the tee: left, fairway or right, by club</li>
+      </ul>
+      <div class="seg" role="tablist" aria-label="Dispersion view">
+        <button role="tab" type="button" id="dtab-app" data-v="app" aria-selected="true">Approach</button>
+        <button role="tab" type="button" id="dtab-tee" data-v="tee" aria-selected="false">Off the tee</button>
+      </div>
+      <p class="small">Example session shown.</p>
     </div>
-    <div class="steps">
-      <div class="step"><span class="n">01</span><h3>Pick a drill</h3><p>Range, wedges, short game or putting. Choose 9, 18 or 27 holes.</p></div>
-      <div class="step"><span class="n">02</span><h3>Play your shot, then tap</h3><p>Log the result between shots. The keypad stays open.</p></div>
-      <div class="step"><span class="n">03</span><h3>See the trend</h3><p>Your score, your Strokes Gained and your weakest area, all in one place.</p></div>
+
+    <div class="dcard">
+      <div id="dview-app">
+        <div class="dhead"><span class="eyebrow">Shot pattern · 140 yds · 10 handicap</span></div>
+        <svg class="pattern" id="bigPat" viewBox="0 0 300 300" role="img" aria-label="Example shot pattern around the pin"></svg>
+        <p class="legend-note"><span class="x">&#10005;</span> centre of your pattern · dashed ring = your typical spread</p>
+        <div class="lrsplit" aria-label="Left and right split">
+          <div class="split-lbl"><span>LEFT</span><span>ON LINE</span><span>RIGHT</span></div>
+          <div class="split-bar" id="lrBar"></div>
+        </div>
+        <div class="lrsplit">
+          <div class="split-lbl"><span>SHORT</span><span>PIN HIGH</span><span>LONG</span></div>
+          <div class="split-bar" id="slBar"></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="eyebrow">Typical miss</span><div class="v sm" id="dMiss">—</div></div>
+          <div class="stat"><span class="eyebrow">Line cost you</span><div class="v sm" id="dCost">—</div></div>
+        </div>
+      </div>
+      <div id="dview-tee" hidden>
+        <div class="dhead"><span class="eyebrow">Tee accuracy · left | fairway | right</span></div>
+        <div id="teeRows" class="tee-rows"></div>
+        <div class="tee-key"><span><i style="background:var(--flag)"></i>Left</span><span><i style="background:var(--green)"></i>Fairway</span><span><i style="background:var(--sand)"></i>Right</span></div>
+        <div class="callout" id="teeBias"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nine divider" id="nine-ball">
+  <div class="wrap">
+    <div class="try-copy">
+      <span class="eyebrow">New · The 9-ball game</span>
+      <h2>Nine shots. Every club. One score.</h2>
+      <p class="lead">Three off the tee, three irons, three wedges, shuffled. Each one asks for a shape, a flag or a number. Score it 2, 1 or 0 and chase 18.</p>
+      <ul class="feat">
+        <li><span class="chip"><svg><use href="#i-nine"/></svg></span>Change club every ball, like the course makes you</li>
+        <li><span class="chip"><svg><use href="#i-range"/></svg></span>Fade it, draw it, hit the back flag, land it at 85</li>
+        <li><span class="chip"><svg><use href="#i-analysis"/></svg></span>See which club and which ask lets you down</li>
+      </ul>
+      <p class="small">Tap a shot to score it. Example round, new shots every time.</p>
+    </div>
+    <div class="ncard">
+      <div class="nhead">
+        <div><span class="eyebrow">The 9-ball game</span><div class="ntotal"><span id="nbTotal">0</span><small>/18</small></div></div>
+        <div class="nmeta"><span id="nbPlayed">0 of 9 played</span><button class="linkbtn" type="button" id="nbNew">New round</button></div>
+      </div>
+      <div class="ngrid" id="nbGrid" aria-label="Nine shots"></div>
+      <div class="nsheet" id="nbSheet" hidden>
+        <div class="nsheet-title" id="nbSheetTitle"></div>
+        <div class="nopts" id="nbOpts"></div>
+      </div>
+      <div class="nverdict" id="nbVerdict" hidden></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="how divider">
+  <div class="wrap">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow">How it works</span>
+        <h2>Open it. It knows what to work on.</h2>
+      </div>
+      <div class="steps steps-v">
+        <div class="step"><span class="n">01</span><h3>Get today's plan</h3><p>The app reads your sessions and suggests three things to work on: your biggest leak, your miss pattern, what you've neglected.</p></div>
+        <div class="step"><span class="n">02</span><h3>Play your shot, then tap</h3><p>Log the result between shots. The keypad stays open.</p></div>
+        <div class="step"><span class="n">03</span><h3>See it, share it</h3><p>Your score, shot pattern and weakest area in one place. Share a card of the good ones.</p></div>
+      </div>
+    </div>
+    <div class="phone phone-sm" aria-label="Welcome screen with today's suggestions">
+      <div class="screen">
+        <div class="statusbar"><span>9:41</span><span>&#9679;&#9679;&#9679; 100%</span></div>
+        <div class="appbar"><img src="images/logo.jpg" alt=""><b>THE PRACTICE APP</b><span class="pb">PLAYER</span></div>
+        <div class="eyebrow" style="font-family:var(--sys);letter-spacing:.1em;font-size:10px">WELCOME</div>
+        <div style="font-size:22px;margin:2px 0 2px">Welcome, Alex</div>
+        <div style="font-size:11px;color:var(--dim);margin-bottom:12px">Last practised 2 days ago · Here's what to work on today</div>
+        <div class="wcards">
+          <div class="wcard"><span class="wtag" style="color:var(--flag)">BIGGEST LEAK</span><b>Distance Control: 120–140 yds</b><span>Your 120–130 yds shots lose the most, −0.21 strokes gained per shot.</span><em>Open drill &#8250;</em></div>
+          <div class="wcard"><span class="wtag" style="color:var(--sand)">MISS PATTERN</span><b>Tee Accuracy: misses go right</b><span>71% of your recent tee misses finished right.</span><em>Open drill &#8250;</em></div>
+          <div class="wcard"><span class="wtag" style="color:var(--green-lt)">NEGLECTED</span><b>Putting</b><span>Last practised 12 days ago.</span><em>Open drill &#8250;</em></div>
+        </div>
+        <div class="wgo">LET'S GO</div>
+      </div>
     </div>
   </div>
 </section>
@@ -203,9 +308,14 @@
 <section class="compare divider" id="compare">
   <div class="wrap">
     <div class="try-copy">
-      <span class="eyebrow">Compare with friends</span>
+      <span class="eyebrow">Compete with friends</span>
       <h2>Settle the argument.</h2>
-      <p class="lead">Add your playing partners and see who really has the best short game. Real stats, side by side.</p>
+      <p class="lead">Play head-to-head, then see who really has the best short game. Real stats, side by side.</p>
+      <ul class="feat">
+        <li><span class="chip"><svg><use href="#i-compete"/></svg></span>2 to 4 players on Range, Short Game or Putting</li>
+        <li><span class="chip"><svg><use href="#i-people"/></svg></span>Add friends and the result is logged in their app too</li>
+        <li><span class="chip"><svg><use href="#i-analysis"/></svg></span>Compare stats across every part of your game</li>
+      </ul>
       <div class="seg" role="tablist" aria-label="Compare section">
         <button role="tab" id="seg-range" aria-selected="true" data-k="range">Range</button>
         <button role="tab" id="seg-tee" aria-selected="false" data-k="tee">Tee</button>
@@ -269,17 +379,18 @@
     <div class="plans">
       <div class="plan">
         <span class="eyebrow">Monthly</span>
-        <div class="price">£4.99<small>/ month</small></div>
+        <div class="price">£3.99<small>/ month</small></div>
         <p>Every drill, every stat. Cancel anytime.</p>
       </div>
       <div class="plan best">
-        <span class="badge">SAVE 35%</span>
+        <span class="badge">SAVE 16%</span>
         <span class="eyebrow">Annual</span>
-        <div class="price">£39<small>/ year</small></div>
+        <div class="price">£39.99<small>/ year</small></div>
         <p>A full season of practice, scored.</p>
       </div>
     </div>
-    <p style="margin-top:18px"><a class="btn btn-ghost" href="pricing.html">Free trial and coach plans</a></p>
+    <p class="note" style="margin-top:14px">Both start with a 30-day free trial.</p>
+    <p style="margin-top:14px"><a class="btn btn-ghost" href="pricing.html">See full pricing</a></p>
   </div>
 </section>
 
@@ -298,7 +409,7 @@
           <input id="email" name="email" type="email" required placeholder="you@email.com" aria-label="Email address">
           <button class="btn btn-primary" type="submit">Join the waitlist</button>
         </form>
-        <p class="formnote" id="formnote">Early members get launch pricing locked in.</p>
+        <p class="formnote" id="formnote">We'll email you the day it launches.</p>
       </div>
     </div>
   </div>
