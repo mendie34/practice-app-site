@@ -173,7 +173,8 @@
     function showTier(k){var r=T[k];tb.innerHTML='<tr><td>'+r[0]+'</td><td class="e">\u2264 '+r[1]+'%</td><td class="b">\u2264 '+r[2]+'%</td><td>\u2264 '+r[3]+'%</td><td class="bo">\u2264 '+r[4]+'%</td><td class="d">&gt; '+r[4]+'%</td></tr>';
       document.querySelectorAll('#tierSeg button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k)});}
     document.querySelectorAll('#tierSeg button').forEach(function(b){b.addEventListener('click',function(){showTier(b.dataset.k)})});}
-  document.getElementById('waitlist').addEventListener('submit',function(e){
+  var wl=document.getElementById('waitlist');
+  if(wl)wl.addEventListener('submit',function(e){
     e.preventDefault();
     var form=e.target,note=document.getElementById('formnote');
     var body=new URLSearchParams({'form-name':'waitlist','email':form.email.value,'bot-field-2':form['bot-field-2'].value}).toString();

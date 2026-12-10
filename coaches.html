@@ -44,7 +44,7 @@
   <div class="wrap">
     <a class="brand" href="index.html"><img src="images/logo.jpg" alt="">THE PRACTICE APP</a>
     <div class="navlinks"><a href="scoring.html">Scoring</a><a href="why-practice.html">Why practice</a><a href="coaches.html" aria-current="page">Coaches</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
-    <a class="btn btn-primary" href="#join">Join the waitlist</a>
+    <a class="btn btn-primary" href="https://coach.thepracticeapp.co.uk/">Open the coach app</a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
   </div>
   <div class="wrap mobile-menu" id="mobileMenu"><a href="index.html">Home</a><a href="scoring.html">Scoring</a><a href="why-practice.html">Why practice</a><a href="coaches.html" aria-current="page">Coaches</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
@@ -56,7 +56,7 @@
       <span class="eyebrow">For coaches</span>
       <h1>See every rep <span class="g">between lessons.</span></h1>
       <p class="lead">Players connect to you once. Their practice flows to your dashboard, so every lesson starts with the facts.</p>
-      <div class="hero-ctas"><a class="btn btn-primary" href="#join">Get coach access</a><a class="btn btn-ghost" href="#coach-pricing">Coach pricing</a></div>
+      <div class="hero-ctas"><a class="btn btn-primary" href="#join">Get started</a><a class="btn btn-ghost" href="#coach-pricing">Coach pricing</a></div>
     </div>
     <img class="photo" src="images/photo-coach-player-2026.jpg" alt="A coach and player reviewing session stats together on the course" style="aspect-ratio:1/1">
   </div>
@@ -122,17 +122,22 @@
   <div class="wrap">
     <div class="cta-box">
       <div style="display:flex;flex-direction:column;gap:14px">
-        <span class="eyebrow">Launching soon</span>
-        <h2>Your next range session could have a score.</h2>
+        <span class="eyebrow">For coaches</span>
+        <h2>Start seeing every rep between lessons.</h2>
+        <p class="lead" style="margin:0">Register as a coach, give your players your code, and approve their connection requests.</p>
+        <div><a class="btn btn-primary" href="https://coach.thepracticeapp.co.uk/">Open the coach app</a></div>
       </div>
       <div>
-        <form id="waitlist" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field-2">
-          <input type="hidden" name="form-name" value="waitlist">
-          <p class="hp"><label>Leave blank <input name="bot-field-2"></label></p>
-          <input id="email" name="email" type="email" required placeholder="you@email.com" aria-label="Email address">
-          <button class="btn btn-primary" type="submit">Join the waitlist</button>
-        </form>
-        <p class="formnote" id="formnote">We'll email you the day it launches.</p>
+        <ol class="signup-steps">
+          <li><strong>Register as a coach</strong><span>Create your coach account in the coach app, or <a href="contact.html" style="color:var(--green-lt)">get in touch</a> and we'll help.</span></li>
+          <li><strong>Share your code</strong><span>Your players name you at sign-up and save on the yearly plan.</span></li>
+          <li><strong>Approve and see their practice</strong><span>Once you approve a request, their stats appear on your dashboard.</span></li>
+        </ol>
+        <div class="install">
+          <div class="install-title">Add it to your phone</div>
+          <p><strong>iPhone:</strong> open <span class="nowrap">coach.thepracticeapp.co.uk</span> in Safari, tap Share, then Add to Home Screen.</p>
+          <p><strong>Android:</strong> open it in Chrome and tap Install.</p>
+        </div>
       </div>
     </div>
   </div>

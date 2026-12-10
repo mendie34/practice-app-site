@@ -367,3 +367,28 @@ table.bands-t{width:100%;border-collapse:collapse;font-family:var(--mono);font-s
 footer .legal-links a,footer .copy{font-size:13px;color:var(--dim)}
 footer .legal-links{flex-basis:100%}
 footer .copy{flex-basis:100%}
+
+/* Sign-up section */
+.signup-steps{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:st}
+.signup-steps li{counter-increment:st;display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start}
+.signup-steps li::before{content:counter(st);grid-row:1 / span 2;width:34px;height:34px;border-radius:50%;background:var(--green-tint);color:var(--green-lt);font-family:var(--mono);font-weight:700;display:flex;align-items:center;justify-content:center}
+.signup-steps strong{font-size:16px}
+.signup-steps span{font-size:14px;color:var(--dim)}
+.install{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.install-title{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand);margin-bottom:8px}
+.install p{margin:0 0 6px;font-size:14px;color:var(--cream)}
+.nowrap{white-space:nowrap}
+
+/* Games section */
+.games .gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.gcard h3{margin:0;font-size:22px}
+.gcard p{margin:0;font-size:15px;color:var(--cream)}
+.gcard .small{color:var(--dim);font-size:13px}
+.gtag{align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand);background:rgba(217,170,76,.12);padding:3px 10px;border-radius:99px}
+.rgbar{display:flex;gap:3px;height:30px;border-radius:8px;overflow:hidden;margin-top:4px}
+.rgbar span{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;font-weight:700;color:#14140f}
+.rgbar .r{background:var(--flag)}
+.rgbar .g{background:var(--green-lt)}
+.rglabels{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:-6px}
+@media (max-width:860px){.games .gcards{grid-template-columns:1fr}}
